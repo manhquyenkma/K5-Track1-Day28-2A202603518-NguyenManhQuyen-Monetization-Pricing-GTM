@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Mạnh Quyền
+- Mã học viên: 2A202603518
+- Lớp: K5-Track1
+- Bài đã chọn: B · Harbor Docs
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Doanh nghiệp SME trả từ túi tiền vận hành (COO/Hành chính duyệt) theo gói 150.000đ/ghế/tháng (40 ghế = 6.000.000đ/tháng, kèm hạn mức 15 cuộc họp/ghế) để thay 168 giờ công ghi chép (25.200.000đ/tháng).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí mỗi job hoàn thành là 6.356đ, biên lãi gộp đạt 69,7% (4.184.604đ/khách/tháng), và ngưỡng sống còn ở 80,5 cuộc/ghế nặng/tháng (hiện tại mới 40 cuộc).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp khách qua đối tác Base.vn Marketplace (vì doanh thu 230,8 USD/tháng nằm trong vùng chết nếu tự nuôi sales) và thuyết phục bằng cam kết zero-data-retention, trích dẫn timestamp ghi âm gốc cùng báo cáo tiết kiệm 19,2 triệu đồng ròng/tháng.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,9 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Giá 150.000đ/ghế có giới hạn số cuộc họp không? | Bổ sung rõ "(kèm hạn mức 15 cuộc/ghế)" ngay cạnh Value metric ở mục 2. |
